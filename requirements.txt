@@ -1,0 +1,10 @@
+easyocr
+pandas
+xlsxwriter
+openpyxl
+pillow
+numpy
+torch
+torchvision
+opencv-python-headless
+pyinstaller
